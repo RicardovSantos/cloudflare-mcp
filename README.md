@@ -18,6 +18,12 @@ Claude ──(MCP)──> cloudflare-mcp ──(REST, token seu)──> api.clou
 
 > **Atenção:** DNS, e-mail e Workers decidem para onde vão o tráfego e as mensagens do seu domínio. O token define o poder real deste servidor: comece com um token **somente leitura**. Comentários e nomes vindos da API são conteúdo de terceiros. Leia o [SECURITY.md](SECURITY.md) antes de ligar a escrita.
 
+## Por que eu fiz este MCP
+
+| Problema | Solução |
+|---|---|
+| Migrei o DNS de vários domínios para o Cloudflare, e criar um subdomínio a cada serviço novo virou trabalho repetitivo no painel. | Zonas, DNS, cache, e-mail e Workers pela conversa. A escrita vem desligada e tem três níveis de poder, sempre com prévia e confirmação. |
+
 ## Três níveis de poder
 
 | Nível | Como ligar | O que permite |
